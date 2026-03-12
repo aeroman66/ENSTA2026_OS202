@@ -63,7 +63,7 @@ ProjetFinal/
 - `cpp/ant_simu_mpi.cpp` : implémentation MPI avec cartes de phéromones répliquées et réductions collectives.
 - `include/` : en-têtes partagés pour les types de base, les fourmis, les phéromones, le rendu, la génération aléatoire et la génération du terrain.
 - `output/` : sorties de benchmarks et fichiers de mesures utilisés dans le rapport.
-- `Rapport.md` et `docs/Rapport.pdf` : rapport rédigé et sa version exportée en PDF.
+- `Rapport.md` et `Rapport.pdf` : rapport rédigé et sa version exportée en PDF.
 
 ## Compilation
 
