@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+
+# macOS
+.DS_Store
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# IDE folders
+.vscode/
+.idea/

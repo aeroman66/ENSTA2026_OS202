@@ -1,0 +1,25 @@
+=== T=1 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000860199s, evap=0.000282476s, update=4.22485e-06s, render=0s, total=0.0011469s, food=511
+[perf] avg/5000 : ants=0.000896451s, evap=0.000282761s, update=4.47594e-06s, render=0s, total=0.00118369s, food=12775
+[perf] avg/5000 : ants=0.000916258s, evap=0.000279757s, update=4.19518e-06s, render=0s, total=0.00120021s, food=39378
+=== T=2 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000860187s, evap=0.000282541s, update=4.04734e-06s, render=0s, total=0.00114678s, food=511
+[perf] avg/5000 : ants=0.000889105s, evap=0.000281232s, update=3.96464e-06s, render=0s, total=0.0011743s, food=12775
+[perf] avg/5000 : ants=0.000918038s, evap=0.000284005s, update=4.09168e-06s, render=0s, total=0.00120613s, food=39378
+=== T=4 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000861941s, evap=0.000281069s, update=4.30296e-06s, render=0s, total=0.00114731s, food=511
+[perf] avg/5000 : ants=0.00089717s, evap=0.000281639s, update=4.58298e-06s, render=0s, total=0.00118339s, food=12775
+[perf] avg/5000 : ants=0.00091423s, evap=0.000280185s, update=4.2925e-06s, render=0s, total=0.00119871s, food=39378
+=== T=8 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000860559s, evap=0.000282773s, update=4.44226e-06s, render=0s, total=0.00114777s, food=511
+[perf] avg/5000 : ants=0.000891012s, evap=0.000280834s, update=4.49541e-06s, render=0s, total=0.00117634s, food=12775
+[perf] avg/5000 : ants=0.000917646s, evap=0.000283259s, update=5.25279e-06s, render=0s, total=0.00120616s, food=39378
+=== T=16 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000854181s, evap=0.000279014s, update=4.45854e-06s, render=0s, total=0.00113765s, food=511
+[perf] avg/5000 : ants=0.000892828s, evap=0.000279699s, update=4.09816e-06s, render=0s, total=0.00117662s, food=12775
+[perf] avg/5000 : ants=0.000912053s, evap=0.000279759s, update=4.12142e-06s, render=0s, total=0.00119593s, food=39378

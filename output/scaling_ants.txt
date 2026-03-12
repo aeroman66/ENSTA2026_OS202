@@ -1,0 +1,15 @@
+=== ANTS=1000 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000177754s, evap=0.000267734s, update=4.19116e-06s, render=0s, total=0.000449679s, food=5
+[perf] avg/5000 : ants=0.000171548s, evap=0.000265038s, update=4.08852e-06s, render=0s, total=0.000440675s, food=62
+[perf] avg/5000 : ants=0.000164825s, evap=0.000266428s, update=5.27775e-06s, render=0s, total=0.000436531s, food=103
+=== ANTS=5000 ===
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.00085555s, evap=0.000278025s, update=4.11841e-06s, render=0s, total=0.00113769s, food=511
+[perf] avg/5000 : ants=0.000893773s, evap=0.000280111s, update=4.5427e-06s, render=0s, total=0.00117843s, food=12775
+[perf] avg/5000 : ants=0.000905757s, evap=0.000277353s, update=4.41197e-06s, render=0s, total=0.00118752s, food=39378
+=== ANTS=20000 ===
+La première nourriture est arrivée au nid a l'iteration 886
+[perf] avg/5000 : ants=0.00354173s, evap=0.000285828s, update=4.80497e-06s, render=0s, total=0.00383237s, food=127276
+[perf] avg/5000 : ants=0.00327374s, evap=0.000283708s, update=4.33873e-06s, render=0s, total=0.00356178s, food=350489
+[perf] avg/5000 : ants=0.00307838s, evap=0.00028629s, update=4.15083e-06s, render=0s, total=0.00336882s, food=621448

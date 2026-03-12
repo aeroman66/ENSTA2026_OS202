@@ -1,0 +1,4 @@
+La première nourriture est arrivée au nid a l'iteration 692
+[perf] avg/500 : ants=0.00103616s, reduce=7.91596e-07s, evap=0.000296661s, update=5.48409e-06s, total=0.00133909s, food=1
+[perf] avg/500 : ants=0.00100322s, reduce=6.73268e-07s, evap=0.00027733s, update=4.95129e-06s, total=0.00128617s, food=47
+[perf] avg/500 : ants=0.000958131s, reduce=6.17752e-07s, evap=0.000262356s, update=4.49472e-06s, total=0.0012256s, food=153

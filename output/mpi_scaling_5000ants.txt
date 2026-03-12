@@ -1,0 +1,24 @@
+=== P=1 ===
+La première nourriture est arrivée au nid a l'iteration 692
+[perf] avg/1000 : ants=0.000968325s, reduce=6.05718e-07s, evap=0.000253426s, update=4.36472e-06s, total=0.00122672s, food=106
+[perf] avg/1000 : ants=0.000948658s, reduce=6.35992e-07s, evap=0.000246568s, update=4.88204e-06s, total=0.00120074s, food=1039
+[perf] avg/1000 : ants=0.000997898s, reduce=5.02214e-07s, evap=0.000224055s, update=4.28905e-06s, total=0.00122674s, food=5593
+[perf] avg/1000 : ants=0.000999818s, reduce=4.74764e-07s, evap=0.000218205s, update=4.36394e-06s, total=0.00122286s, food=12914
+=== P=2 ===
+La première nourriture est arrivée au nid a l'iteration 692
+[perf] avg/1000 : ants=0.000552819s, reduce=0.00201404s, evap=0.000329498s, update=4.98894e-06s, total=0.00290013s, food=112
+[perf] avg/1000 : ants=0.000517402s, reduce=0.00196374s, evap=0.000293163s, update=4.37148e-06s, total=0.00277536s, food=1381
+[perf] avg/1000 : ants=0.000561717s, reduce=0.00201166s, evap=0.000329278s, update=5.04915e-06s, total=0.00290334s, food=7259
+[perf] avg/1000 : ants=0.000619083s, reduce=0.00210045s, evap=0.000423862s, update=6.32324e-06s, total=0.00314799s, food=14390
+=== P=4 ===
+La première nourriture est arrivée au nid a l'iteration 692
+[perf] avg/1000 : ants=0.000454151s, reduce=0.00409508s, evap=0.000739191s, update=7.36362e-06s, total=0.00525735s, food=112
+[perf] avg/1000 : ants=0.000456455s, reduce=0.00417958s, evap=0.000759826s, update=7.7391e-06s, total=0.00536202s, food=1381
+[perf] avg/1000 : ants=0.000422484s, reduce=0.00409658s, evap=0.000749662s, update=7.24364e-06s, total=0.00524749s, food=7259
+[perf] avg/1000 : ants=0.000450992s, reduce=0.00416955s, evap=0.000870949s, update=9.0665e-06s, total=0.00548107s, food=14390
+=== P=8 ===
+La première nourriture est arrivée au nid a l'iteration 692
+[perf] avg/1000 : ants=0.000577482s, reduce=0.486873s, evap=0.00260433s, update=3.28588e-05s, total=0.489828s, food=112
+[perf] avg/1000 : ants=0.000545616s, reduce=0.413774s, evap=0.00240581s, update=3.70816e-05s, total=0.416498s, food=1381
+[perf] avg/1000 : ants=0.000492041s, reduce=0.4776s, evap=0.00250011s, update=4.0263e-05s, total=0.480357s, food=7259
+[perf] avg/1000 : ants=0.000507899s, reduce=0.476757s, evap=0.00241397s, update=3.33434e-05s, total=0.479501s, food=14390

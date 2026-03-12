@@ -1,0 +1,25 @@
+=== T=1 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000176239s, evap=0.000170743s, update=4.2377e-06s, render=0s, total=0.000351219s, food=5
+[perf] avg/5000 : ants=0.000172032s, evap=0.000170858s, update=4.24636e-06s, render=0s, total=0.000347136s, food=62
+[perf] avg/5000 : ants=0.000166704s, evap=0.000168542s, update=4.23359e-06s, render=0s, total=0.00033948s, food=103
+=== T=2 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000178699s, evap=0.000146905s, update=4.74069e-06s, render=0s, total=0.000330344s, food=5
+[perf] avg/5000 : ants=0.000173061s, evap=0.000143479s, update=4.57136e-06s, render=0s, total=0.000321112s, food=62
+[perf] avg/5000 : ants=0.000169978s, evap=0.000145133s, update=4.5612e-06s, render=0s, total=0.000319672s, food=103
+=== T=4 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000184165s, evap=7.88618e-05s, update=7.125e-06s, render=0s, total=0.000270151s, food=5
+[perf] avg/5000 : ants=0.000179614s, evap=7.80366e-05s, update=7.05256e-06s, render=0s, total=0.000264703s, food=62
+[perf] avg/5000 : ants=0.000176475s, evap=7.87497e-05s, update=7.19182e-06s, render=0s, total=0.000262417s, food=103
+=== T=8 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000195187s, evap=5.0132e-05s, update=6.04165e-06s, render=0s, total=0.000251361s, food=5
+[perf] avg/5000 : ants=0.00019093s, evap=4.86974e-05s, update=6.0034e-06s, render=0s, total=0.000245631s, food=62
+[perf] avg/5000 : ants=0.000183663s, evap=5.26907e-05s, update=5.96304e-06s, render=0s, total=0.000242317s, food=103
+=== T=16 ===
+La première nourriture est arrivée au nid a l'iteration 6175
+[perf] avg/5000 : ants=0.000270842s, evap=6.09228e-05s, update=9.21029e-06s, render=0s, total=0.000340975s, food=5
+[perf] avg/5000 : ants=0.000265378s, evap=5.67237e-05s, update=9.26696e-06s, render=0s, total=0.000331369s, food=62
+[perf] avg/5000 : ants=0.000256976s, evap=5.89744e-05s, update=9.30166e-06s, render=0s, total=0.000325253s, food=103

@@ -1,0 +1,5 @@
+[0] La première nourriture est arrivée au nid a l'iteration [0] 692
+[0] [perf] avg/1000 : ants=0.000577482s, reduce=0.486873s[0] , evap=0.00260433s, update=3.28588e-05s, total=0.489828s, food=112
+[0] [perf] avg/1000 : ants=0.000545616s, reduce=0.413774s, evap=0.00240581s, update=3.70816e-05[0] s, total=0.416498s, food=1381[0] 
+[0] [perf] avg/1000 : ants=0.000492041s, reduce=0.4776s, evap=0.00250011s, update=4.0263e-05s, total=[0] 0.480357s, food=7259
+[0] [perf] avg/1000 : ants=0.000507899s, reduce=0.476757s, evap=0.00241397s, update=3.33434e-05s, total=0.479501s[0] , food=[0] 14390

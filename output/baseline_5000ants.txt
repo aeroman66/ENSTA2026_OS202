@@ -1,0 +1,4 @@
+La première nourriture est arrivée au nid a l'iteration 1969
+[perf] avg/5000 : ants=0.000858427s, evap=0.000281213s, update=4.55916e-06s, render=0s, total=0.0011442s, food=511
+[perf] avg/5000 : ants=0.000892522s, evap=0.000280217s, update=4.15287e-06s, render=0s, total=0.00117689s, food=12775
+[perf] avg/5000 : ants=0.000913641s, evap=0.00028084s, update=4.43045e-06s, render=0s, total=0.00119891s, food=39378
